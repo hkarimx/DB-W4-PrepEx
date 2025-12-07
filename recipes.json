@@ -1,39 +1,88 @@
 [
   {
-    "title": "Garlic Butter Steak Bites",
-    "categories": ["Dinner", "Beef"],
-    "prep_time_minutes": 15,
-    "servings": 2,
+    "title": "No-Bake Cheesecake",
+    "description": "Cheesecake without baking.",
+    "labels": ["Cake", "No-Bake", "Vegetarian"],
     "ingredients": [
-      { "name": "Beef sirloin", "quantity": 250, "unit": "grams" },
-      { "name": "Butter", "quantity": 2, "unit": "tbsp" },
-      { "name": "Garlic", "quantity": 3, "unit": "cloves" },
-      { "name": "Parsley", "quantity": 1, "unit": "tbsp" }
+      { "name": "Condensed milk", "measurement": null },
+      { "name": "Cream Cheese", "measurement": null },
+      { "name": "Lemon Juice", "measurement": null },
+      { "name": "Pie Crust", "measurement": null },
+      { "name": "Cherry Jam", "measurement": null }
     ],
     "instructions": [
-      { "order": 1, "description": "Cut beef into bite-sized pieces." },
-      { "order": 2, "description": "Sear beef in a hot pan until browned." },
-      { "order": 3, "description": "Add butter and garlic and cook for 1 minute." },
-      { "order": 4, "description": "Stir in parsley and serve warm." }
-    ],
-    "tags": ["Beef", "Quick"]
+      { "order": 1, "text": "Beat cream cheese." },
+      { "order": 2, "text": "Add condensed milk and lemon juice." },
+      { "order": 3, "text": "Pour into crust and top with jam." }
+    ]
   },
   {
-    "title": "Crispy Chicken Cutlets",
-    "categories": ["Dinner", "Chicken"],
-    "prep_time_minutes": 25,
-    "servings": 3,
+    "title": "Roasted Brussels Sprouts",
+    "description": "Brussels sprouts with lemon and sesame.",
+    "labels": ["Vegan", "Gluten-Free"],
     "ingredients": [
-      { "name": "Chicken breast", "quantity": 400, "unit": "grams" },
-      { "name": "Breadcrumbs", "quantity": 100, "unit": "grams" },
-      { "name": "Eggs", "quantity": 2, "unit": "piece" },
-      { "name": "Flour", "quantity": 50, "unit": "grams" }
+      { "name": "Brussels Sprouts", "measurement": null },
+      { "name": "Lemon Juice", "measurement": null },
+      { "name": "Sesame seeds", "measurement": null },
+      { "name": "Pepper", "measurement": null },
+      { "name": "Salt", "measurement": null },
+      { "name": "Olive oil", "measurement": null }
     ],
     "instructions": [
-      { "order": 1, "description": "Slice chicken into thin cutlets." },
-      { "order": 2, "description": "Coat chicken in flour, egg and breadcrumbs." },
-      { "order": 3, "description": "Pan-fry until golden and fully cooked." }
+      { "order": 1, "text": "Preheat oven." },
+      { "order": 2, "text": "Mix ingredients." },
+      { "order": 3, "text": "Bake on tray." }
+    ]
+  },
+  {
+    "title": "Mac & Cheese",
+    "description": "Classic macaroni and cheese.",
+    "labels": ["Vegetarian"],
+    "ingredients": [
+      { "name": "Macaroni", "measurement": null },
+      { "name": "Butter", "measurement": null },
+      { "name": "Flour", "measurement": null },
+      { "name": "Salt", "measurement": null },
+      { "name": "Pepper", "measurement": null },
+      { "name": "Milk", "measurement": null },
+      { "name": "Shredded Cheddar cheese", "measurement": null }
     ],
-    "tags": ["Chicken", "Crispy"]
+    "instructions": [
+      { "order": 1, "text": "Cook macaroni." },
+      { "order": 2, "text": "Make cheese sauce." },
+      { "order": 3, "text": "Combine and serve." }
+    ]
+  },
+  {
+    "title": "Tamagoyaki Japanese Omelette",
+    "description": "Japanese-style rolled omelette.",
+    "labels": ["Vegetarian", "Japanese"],
+    "ingredients": [
+      { "name": "Eggs", "measurement": null },
+      { "name": "Soy sauce", "measurement": null },
+      { "name": "Sugar", "measurement": null },
+      { "name": "Salt", "measurement": null },
+      { "name": "Olive oil", "measurement": null }
+    ],
+    "instructions": [
+      { "order": 1, "text": "Beat eggs with soy sauce and sugar." },
+      { "order": 2, "text": "Cook in layers and roll." }
+    ]
+  },
+  {
+    "title": "Vegetarian Japanese Potato Salad",
+    "description": "Potato salad that is vegetarian, vegan and Japanese.",
+    "labels": ["Vegetarian", "Vegan", "Japanese"],
+    "ingredients": [
+      { "name": "Potato", "measurement": null },
+      { "name": "Salt", "measurement": null },
+      { "name": "Pepper", "measurement": null },
+      { "name": "Olive oil", "measurement": null },
+      { "name": "Vinegar", "measurement": null }
+    ],
+    "instructions": [
+      { "order": 1, "text": "Boil potatoes." },
+      { "order": 2, "text": "Mix with dressing." }
+    ]
   }
 ]
