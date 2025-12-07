@@ -1,0 +1,39 @@
+[
+  {
+    "title": "Garlic Butter Steak Bites",
+    "categories": ["Dinner", "Beef"],
+    "prep_time_minutes": 15,
+    "servings": 2,
+    "ingredients": [
+      { "name": "Beef sirloin", "quantity": 250, "unit": "grams" },
+      { "name": "Butter", "quantity": 2, "unit": "tbsp" },
+      { "name": "Garlic", "quantity": 3, "unit": "cloves" },
+      { "name": "Parsley", "quantity": 1, "unit": "tbsp" }
+    ],
+    "instructions": [
+      { "order": 1, "description": "Cut beef into bite-sized pieces." },
+      { "order": 2, "description": "Sear beef in a hot pan until browned." },
+      { "order": 3, "description": "Add butter and garlic and cook for 1 minute." },
+      { "order": 4, "description": "Stir in parsley and serve warm." }
+    ],
+    "tags": ["Beef", "Quick"]
+  },
+  {
+    "title": "Crispy Chicken Cutlets",
+    "categories": ["Dinner", "Chicken"],
+    "prep_time_minutes": 25,
+    "servings": 3,
+    "ingredients": [
+      { "name": "Chicken breast", "quantity": 400, "unit": "grams" },
+      { "name": "Breadcrumbs", "quantity": 100, "unit": "grams" },
+      { "name": "Eggs", "quantity": 2, "unit": "piece" },
+      { "name": "Flour", "quantity": 50, "unit": "grams" }
+    ],
+    "instructions": [
+      { "order": 1, "description": "Slice chicken into thin cutlets." },
+      { "order": 2, "description": "Coat chicken in flour, egg and breadcrumbs." },
+      { "order": 3, "description": "Pan-fry until golden and fully cooked." }
+    ],
+    "tags": ["Chicken", "Crispy"]
+  }
+]
